@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fe52790e_140b0f0e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-11-28T22:59:04Z",
+      "side": 1,
+      "message": "pls pls pls tell your bot to be concise in commit msgs. These are meme worth length for a single line change.",
+      "revId": "8742b915d2f9d1bf88a12c498d8843881f00df05",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
